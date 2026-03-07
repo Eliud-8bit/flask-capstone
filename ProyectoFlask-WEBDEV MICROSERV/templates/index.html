@@ -1,0 +1,16 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <nav> <a href="/">Inicio</a> | <a href="/usuarios">Usuarios</a> </nav>
+<title>{{ title }}</title>
+</head>
+<body>
+<h1>Bienvenido a mi Aplicación Flask {{ user_name }}</h1>
+<p>Esta es la página de inicio principal que utiliza Jinja2.</p>
+<ul>
+{% for item in items %}
+<li>{{ item }}</li>
+{% endfor %}
+</ul>
+</body>
+</html>
